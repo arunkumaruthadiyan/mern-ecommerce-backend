@@ -1,0 +1,4 @@
+PORT=5000
+# நீங்கள் விரும்பினால் Atlas URL அல்லது Local MongoDB URL இரண்டில் ஒன்றை வைக்கலாம்:
+MONGO_URI=mongodb://localhost:27017/ecommerce
+JWT_SECRET=supersecretjwtkey_12345
